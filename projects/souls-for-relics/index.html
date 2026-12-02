@@ -14,6 +14,7 @@
   <script src="../../assets/language.js" defer></script>
   <script src="../../assets/trailer-stream.js" defer></script>
   <script src="../../assets/steam-widget.js" defer></script>
+  <script src="../../assets/browser-demo.js" defer></script>
 </head>
 <body class="project theme-souls">
   <a class="skip" href="#main"><span data-pt="Pular para o conteúdo">Skip to content</span></a>
@@ -92,7 +93,7 @@
           <p class="pitch"><span data-pt="Monte uma combinação de relíquias, veja seu personagem lutar e use as almas que ganhar na próxima partida.">Build a relic loadout, watch it fight, and spend the souls you earn on the next run.</span></p>
           <div class="actions">
             <a class="button primary button-steam" href="https://store.steampowered.com/app/5056300/" target="_blank" rel="noopener noreferrer"><span data-pt="Ver na Steam">View on Steam</span></a>
-            <a class="button secondary button-demo" href="https://hackoondev.itch.io/souls-for-relics-demo" target="_blank" rel="noopener noreferrer"><span data-pt="Jogar a demo no navegador">Play online demo</span></a>
+            <a class="button secondary button-demo" href="https://hackoondev.com/projects/souls-for-relics/#browser-demo" target="_blank" rel="noopener noreferrer"><span data-pt="Jogar a demo no navegador">Play online demo</span></a>
           </div>
         </div>
         <div class="hero-display">
@@ -110,6 +111,20 @@
             </template>
           </details>
         </div>
+      </div>
+    </section>
+
+    <section class="shell browser-demo" id="browser-demo" aria-labelledby="browser-demo-title" hidden>
+      <div class="demo-player">
+        <header class="demo-player-header">
+          <h2 id="browser-demo-title" tabindex="-1"><span data-pt="Demo de Souls for Relics">Souls for Relics Demo</span></h2>
+          <button class="button secondary demo-fullscreen" type="button">
+            <span class="enter-fullscreen"><span data-pt="Tela cheia">Fullscreen</span></span>
+            <span class="exit-fullscreen"><span data-pt="Sair da tela cheia">Exit fullscreen</span></span>
+          </button>
+        </header>
+        <iframe class="demo-frame" data-src="./demo/index.html"
+          width="1280" height="720" title="Souls for Relics Demo" data-pt-title="Demo de Souls for Relics" allow="autoplay" allowfullscreen></iframe>
       </div>
     </section>
 

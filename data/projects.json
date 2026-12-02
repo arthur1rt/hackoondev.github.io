@@ -22,7 +22,7 @@
       ["Relic synergies", "Improve your character’s stats, add new skills, and combine relics to trigger extra effects."],
       ["Branching relic tree", "Spend souls between runs to unlock more relics or raise the level of ones you already have."]
     ],
-    "demo": { "browser": "https://hackoondev.itch.io/souls-for-relics-demo" }
+    "demo": { "embed": "./demo/index.html" }
   },
   {
     "appId": 3491670,
