@@ -44,6 +44,7 @@ function applyLanguage(language, updateUrl = false) {
   const carryLanguage = location.protocol === 'file:' || !stored;
   for (const link of siteLinks) {
     const url = new URL(link.href);
+    if (url.protocol === 'file:' && url.pathname.endsWith('/')) url.pathname += 'index.html';
     if (carryLanguage) url.searchParams.set('lang', language);
     else url.searchParams.delete('lang');
     link.href = url.href;

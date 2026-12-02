@@ -36,7 +36,7 @@ const localizedText = (english, translated = inPortuguese(english)) =>
 const localizedAttr = (name, english, translated = inPortuguese(english)) =>
   ` ${name}="${escape(english)}"${english === translated ? '' : ` data-pt-${name}="${escape(translated)}"`}`;
 const storeUrl = project => `https://store.steampowered.com/app/${project.appId}/`;
-const projectPath = project => `projects/${project.slug}/index.html`;
+const projectPath = project => `projects/${project.slug}/`;
 function projectIconPath(project, prefix) {
   const icon = artwork[project.appId]?.find(image => image.kind === 'desktop-icon');
   return icon?.localPath ? `${prefix}${icon.localPath}` : icon?.url;
@@ -112,6 +112,7 @@ function socialLinks(prefix, className, label) {
 }
 
 function header(prefix, currentProject) {
+  const homePath = prefix || './';
   const avatar = {
     standard: `${prefix}${developer.headerAvatar?.standard ?? developer.image}`,
     retina: developer.headerAvatar?.retina && `${prefix}${developer.headerAvatar.retina}`,
@@ -127,14 +128,14 @@ function header(prefix, currentProject) {
   return `<header class="site-header">
     <div class="shell topbar">
       <div class="header-identity">
-        <a class="brand" href="${prefix}index.html" data-site-link>
+        <a class="brand" href="${homePath}" data-site-link>
           <img src="${escape(avatar.standard)}"${densitySources(avatar)} alt="" width="34" height="34">
           ${escape(developer.name)}
         </a>
         ${socialLinks(prefix, 'header-socials', 'Header social and contact links')}
       </div>
       <nav class="header-nav"${localizedAttr('aria-label', 'Main navigation')}>
-        ${currentProject ? action(`${prefix}index.html`, 'Home') : ''}
+        ${currentProject ? action(homePath, 'Home') : ''}
         <details class="header-menu project-switcher">
           <summary class="button secondary">${localizedText('Projects')}</summary>
           <ul class="menu-options project-options" role="list">
@@ -534,6 +535,6 @@ async function save(path, html) {
 
 await Promise.all([
   save('index.html', hubPage()),
-  ...projects.map(project => save(projectPath(project), projectPage(project))),
+  ...projects.map(project => save(`${projectPath(project)}index.html`, projectPage(project))),
 ]);
 console.log(`Built the homepage and ${projects.length} project pages.`);

@@ -51,7 +51,6 @@
   transition: background-color .16s, border-color .16s;
 }
 .social-links img { width: 1.625rem; height: 1.625rem; }
-.social-links a[href^="mailto:"] { background: #4b2b29; border-color: #ab7458; }
 .social-links a:hover { background: #58303f; border-color: var(--focus); }
 
 .directory-title {
