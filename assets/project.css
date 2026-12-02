@@ -193,35 +193,6 @@
   color-scheme: light;
 }
 
-.browser-demo { padding-block-start: clamp(1.2rem, 2.6vw, 2.6rem); }
-.demo-player {
-  display: flex;
-  flex-direction: column;
-  overflow: hidden;
-  background: #000;
-  border: 1px solid var(--frame);
-  border-radius: var(--radius);
-}
-.demo-player-header {
-  display: flex;
-  flex: 0 0 auto;
-  align-items: center;
-  justify-content: space-between;
-  gap: .65rem;
-  padding: .55rem .75rem;
-  background: var(--panel);
-  border-bottom: 1px solid var(--frame);
-}
-.demo-player-header h2 { font-size: clamp(1.1rem, 2vw, 1.55rem); }
-.demo-fullscreen { color: var(--ink); background: transparent; font-family: inherit; cursor: pointer; }
-.demo-player .exit-fullscreen, .demo-player:is(:fullscreen, .demo-maximized) .enter-fullscreen { display: none; }
-.demo-player:is(:fullscreen, .demo-maximized) .exit-fullscreen { display: inline; }
-.demo-frame { display: block; inline-size: 100%; block-size: auto; aspect-ratio: 16 / 9; border: 0; }
-.demo-player.demo-maximized { position: fixed; inset: 0; z-index: 2; }
-body:has(.demo-player.demo-maximized) { overflow: hidden; }
-.demo-player:is(:fullscreen, .demo-maximized) { border: 0; border-radius: 0; }
-.demo-player:is(:fullscreen, .demo-maximized) .demo-frame { flex: 1 1 0; min-block-size: 0; aspect-ratio: auto; }
-
 .overview {
   display: grid;
   gap: clamp(1.75rem, 4vw, 3.25rem);
