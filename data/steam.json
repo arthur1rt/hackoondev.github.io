@@ -1,0 +1,281 @@
+{
+  "654750": {
+    "title": "Square x Square",
+    "shortDescription": "Battle friends in 2D arenas with looping edges, random power-ups, and over a thousand loadout combinations",
+    "developer": "HackoonDev",
+    "releaseDate": "Sep 6, 2017",
+    "released": true,
+    "freeToPlay": true,
+    "platforms": [
+      "Windows"
+    ],
+    "genres": [
+      "Action",
+      "Casual",
+      "Indie",
+      "Free To Play"
+    ],
+    "demoAppId": null,
+    "screenshots": [
+      {
+        "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/654750/ss_f6cc5c5551511eda3c0a14d89242ee12204a73c2.1920x1080.jpg?t=1781539564",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/654750/ss_f6cc5c5551511eda3c0a14d89242ee12204a73c2.600x338.jpg?t=1781539564"
+      },
+      {
+        "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/654750/ss_e15fd6937a18e00cba155732ff21268dae79c557.1920x1080.jpg?t=1781539564",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/654750/ss_e15fd6937a18e00cba155732ff21268dae79c557.600x338.jpg?t=1781539564"
+      },
+      {
+        "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/654750/ss_3925d8e598af702dfdbed44da3fcb6a3ce23a3d9.1920x1080.jpg?t=1781539564",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/654750/ss_3925d8e598af702dfdbed44da3fcb6a3ce23a3d9.600x338.jpg?t=1781539564"
+      },
+      {
+        "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/654750/ss_1e01d6f7420f165e68d061f345e486258657f446.1920x1080.jpg?t=1781539564",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/654750/ss_1e01d6f7420f165e68d061f345e486258657f446.600x338.jpg?t=1781539564"
+      },
+      {
+        "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/654750/ss_2ded3037dabf73f299b11af47cbd4ef3107a0791.1920x1080.jpg?t=1781539564",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/654750/ss_2ded3037dabf73f299b11af47cbd4ef3107a0791.600x338.jpg?t=1781539564"
+      },
+      {
+        "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/654750/ss_d78ddfbec87d11204bec3242261d24662bdaac27.1920x1080.jpg?t=1781539564",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/654750/ss_d78ddfbec87d11204bec3242261d24662bdaac27.600x338.jpg?t=1781539564"
+      },
+      {
+        "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/654750/ss_97cdef6ef240d84fe1f3b5f262e082b9e4f693a3.1920x1080.jpg?t=1781539564",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/654750/ss_97cdef6ef240d84fe1f3b5f262e082b9e4f693a3.600x338.jpg?t=1781539564"
+      },
+      {
+        "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/654750/ss_eaee1788ad88c68ead2d5b988856482074a22084.1920x1080.jpg?t=1781539564",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/654750/ss_eaee1788ad88c68ead2d5b988856482074a22084.600x338.jpg?t=1781539564"
+      }
+    ],
+    "libraryCapsule": {
+      "standard": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/654750/1318f4beec407ccec102e7ab7ea512bc5244c1ca/library_600x900.jpg?t=1781539564",
+      "retina": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/654750/1318f4beec407ccec102e7ab7ea512bc5244c1ca/library_600x900_2x.jpg?t=1781539564"
+    },
+    "mainCapsule": {
+      "standard": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/654750/d78bec1f3bd15e92a32cb807404e6407d2e3481c/capsule_616x353.jpg?t=1796170724"
+    },
+    "libraryHero": {
+      "standard": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/654750/8409c2bb93b10a9869426889c8ec42f7fb2f4f12/library_hero.jpg?t=1796170724",
+      "retina": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/654750/8409c2bb93b10a9869426889c8ec42f7fb2f4f12/library_hero_2x.jpg?t=1796170724"
+    },
+    "tags": [
+      "Casual",
+      "Indie",
+      "Action",
+      "Free to Play",
+      "Local Multiplayer",
+      "Pixel Graphics"
+    ],
+    "trailer": {
+      "mp4": "https://cdn.akamai.steamstatic.com/steam/apps/256693341/movie_max.mp4",
+      "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256693341/movie_full.jpg?t=1504460092"
+    }
+  },
+  "1391610": {
+    "title": "Drifters Don't Brake",
+    "shortDescription": "Drifters Don’t Brake is a top-down racer where your car never stops accelerating, and drifting is your only way to control speed.",
+    "developer": "HackoonDev",
+    "releaseDate": "Jul 4, 2021",
+    "released": true,
+    "freeToPlay": false,
+    "platforms": [
+      "Windows"
+    ],
+    "genres": [
+      "Casual",
+      "Indie",
+      "Racing"
+    ],
+    "demoAppId": 1399050,
+    "screenshots": [
+      {
+        "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1391610/ss_0576d0e18d69fba5bf1f088ecb6a6cc7e9b7a3cc.1920x1080.jpg?t=1773882231",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1391610/ss_0576d0e18d69fba5bf1f088ecb6a6cc7e9b7a3cc.600x338.jpg?t=1773882231"
+      },
+      {
+        "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1391610/ss_5d6c4b7c0410651c2d9c1aa59cdf17520e0b6bb3.1920x1080.jpg?t=1773882231",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1391610/ss_5d6c4b7c0410651c2d9c1aa59cdf17520e0b6bb3.600x338.jpg?t=1773882231"
+      },
+      {
+        "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1391610/ss_4e5d0ce85a841d2ce6b3f0db87d1a294093414c4.1920x1080.jpg?t=1773882231",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1391610/ss_4e5d0ce85a841d2ce6b3f0db87d1a294093414c4.600x338.jpg?t=1773882231"
+      },
+      {
+        "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1391610/ss_0f51bb5bb621b521dc503368a649478555041913.1920x1080.jpg?t=1773882231",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1391610/ss_0f51bb5bb621b521dc503368a649478555041913.600x338.jpg?t=1773882231"
+      },
+      {
+        "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1391610/ss_fa5f50db1a06f623c6b4ba4d3dfd2d9827d7b65b.1920x1080.jpg?t=1773882231",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1391610/ss_fa5f50db1a06f623c6b4ba4d3dfd2d9827d7b65b.600x338.jpg?t=1773882231"
+      },
+      {
+        "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1391610/ss_f9f0c51df713b3c3f318647413c73de5c1802a19.1920x1080.jpg?t=1773882231",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1391610/ss_f9f0c51df713b3c3f318647413c73de5c1802a19.600x338.jpg?t=1773882231"
+      },
+      {
+        "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1391610/ss_0f3b8acf31fa6972a1fcb001ce5bf70daea405c6.1920x1080.jpg?t=1773882231",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1391610/ss_0f3b8acf31fa6972a1fcb001ce5bf70daea405c6.600x338.jpg?t=1773882231"
+      }
+    ],
+    "libraryCapsule": {
+      "standard": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1391610/library_600x900.jpg?t=1773882231",
+      "retina": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1391610/library_600x900_2x.jpg?t=1773882231"
+    },
+    "mainCapsule": {
+      "standard": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1391610/capsule_616x353.jpg?t=1796171170"
+    },
+    "libraryHero": {
+      "standard": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1391610/0667695b7526467a0fac80e5426ff4de058bd143/library_hero.jpg?t=1796171170",
+      "retina": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1391610/0667695b7526467a0fac80e5426ff4de058bd143/library_hero_2x.jpg?t=1796171170"
+    },
+    "tags": [
+      "Racing",
+      "Driving",
+      "Arcade",
+      "2D",
+      "Top-Down",
+      "Controller"
+    ],
+    "trailer": {
+      "mp4": "https://cdn.akamai.steamstatic.com/steam/apps/256818091/movie_max.mp4",
+      "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256818091/movie_full.jpg?t=1610560066"
+    }
+  },
+  "3491670": {
+    "title": "Drifters Don't Brake: Midnight",
+    "shortDescription": "An arcade racing game where your car never stops accelerating and you can’t brake",
+    "developer": "HackoonDev",
+    "releaseDate": "May 14, 2026",
+    "released": true,
+    "freeToPlay": false,
+    "platforms": [
+      "Windows"
+    ],
+    "genres": [
+      "Indie",
+      "Racing"
+    ],
+    "demoAppId": 3836600,
+    "screenshots": [
+      {
+        "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3491670/912faabf4d4f4bfa3cd6c94f5b19fb7acd23a3d6/ss_912faabf4d4f4bfa3cd6c94f5b19fb7acd23a3d6.1920x1080.jpg?t=1792975523",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3491670/912faabf4d4f4bfa3cd6c94f5b19fb7acd23a3d6/ss_912faabf4d4f4bfa3cd6c94f5b19fb7acd23a3d6.600x338.jpg?t=1792975523"
+      },
+      {
+        "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3491670/896aefe7f30952154cd7e216326701bcd3bcf21b/ss_896aefe7f30952154cd7e216326701bcd3bcf21b.1920x1080.jpg?t=1792975523",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3491670/896aefe7f30952154cd7e216326701bcd3bcf21b/ss_896aefe7f30952154cd7e216326701bcd3bcf21b.600x338.jpg?t=1792975523"
+      },
+      {
+        "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3491670/a5f7b3e36635c2132e163d8d3c83bbd3339780e1/ss_a5f7b3e36635c2132e163d8d3c83bbd3339780e1.1920x1080.jpg?t=1792975523",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3491670/a5f7b3e36635c2132e163d8d3c83bbd3339780e1/ss_a5f7b3e36635c2132e163d8d3c83bbd3339780e1.600x338.jpg?t=1792975523"
+      },
+      {
+        "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3491670/e7179e36e63a0ddd258fdb127e7b0272cba1b28c/ss_e7179e36e63a0ddd258fdb127e7b0272cba1b28c.1920x1080.jpg?t=1792975523",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3491670/e7179e36e63a0ddd258fdb127e7b0272cba1b28c/ss_e7179e36e63a0ddd258fdb127e7b0272cba1b28c.600x338.jpg?t=1792975523"
+      },
+      {
+        "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3491670/7ffaf9d3bda56139154485fc943e96e9796e23e7/ss_7ffaf9d3bda56139154485fc943e96e9796e23e7.1920x1080.jpg?t=1792975523",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3491670/7ffaf9d3bda56139154485fc943e96e9796e23e7/ss_7ffaf9d3bda56139154485fc943e96e9796e23e7.600x338.jpg?t=1792975523"
+      },
+      {
+        "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3491670/26004dca98ff3bc5a26841966fda2120dc0066cc/ss_26004dca98ff3bc5a26841966fda2120dc0066cc.1920x1080.jpg?t=1792975523",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3491670/26004dca98ff3bc5a26841966fda2120dc0066cc/ss_26004dca98ff3bc5a26841966fda2120dc0066cc.600x338.jpg?t=1792975523"
+      }
+    ],
+    "libraryCapsule": {
+      "standard": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3491670/881096910a8f089a124aa017e55d93b61d2ec9a6/library_600x900.jpg?t=1792975523",
+      "retina": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3491670/881096910a8f089a124aa017e55d93b61d2ec9a6/library_600x900_2x.jpg?t=1792975523"
+    },
+    "mainCapsule": {
+      "standard": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3491670/c943994961213b341b74fdce3fd836c0443c7fdb/capsule_616x353.jpg?t=1792975523",
+      "retina": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3491670/c943994961213b341b74fdce3fd836c0443c7fdb/capsule_616x353_2x.jpg?t=1792975523"
+    },
+    "libraryHero": {
+      "standard": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3491670/e4fb3fac1fe650033a558a68c4c1e06c5417d4c5/library_hero.jpg?t=1792975523",
+      "retina": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3491670/e4fb3fac1fe650033a558a68c4c1e06c5417d4c5/library_hero_2x.jpg?t=1792975523"
+    },
+    "tags": [
+      "Racing",
+      "Arcade",
+      "Difficult",
+      "Retro",
+      "Fast-Paced",
+      "Driving"
+    ],
+    "trailer": {
+      "mp4": "https://cdn.akamai.steamstatic.com/steam/apps/257169259/movie_max.mp4",
+      "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257169259/dbb5044b42031bd0b6a0aaf55e02dce4d8ed7de9/movie_full.jpg?t=1776566548"
+    }
+  },
+  "5056300": {
+    "title": "Souls for Relics",
+    "shortDescription": "An incremental roguelite auto-battler where you choose random relics, create powerful synergies, earn souls, and unlock new possibilities between runs.",
+    "developer": "HackoonDev",
+    "releaseDate": "Mar 4, 2027",
+    "released": false,
+    "freeToPlay": false,
+    "platforms": [
+      "Windows"
+    ],
+    "genres": [
+      "Casual",
+      "Indie",
+      "Strategy"
+    ],
+    "demoAppId": 5229870,
+    "screenshots": [
+      {
+        "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5056300/1f8a19977b20701fe01afaa8848469cf5c1cc9e5/ss_1f8a19977b20701fe01afaa8848469cf5c1cc9e5.1920x1080.jpg?t=1792357775",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5056300/1f8a19977b20701fe01afaa8848469cf5c1cc9e5/ss_1f8a19977b20701fe01afaa8848469cf5c1cc9e5.600x338.jpg?t=1792357775"
+      },
+      {
+        "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5056300/c9ce42a246a5fb423cc410ca7412ef93968ab4d5/ss_c9ce42a246a5fb423cc410ca7412ef93968ab4d5.1920x1080.jpg?t=1792357775",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5056300/c9ce42a246a5fb423cc410ca7412ef93968ab4d5/ss_c9ce42a246a5fb423cc410ca7412ef93968ab4d5.600x338.jpg?t=1792357775"
+      },
+      {
+        "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5056300/2295dc1841071748faf0ae8e8228aa3b8fab4bfb/ss_2295dc1841071748faf0ae8e8228aa3b8fab4bfb.1920x1080.jpg?t=1792357775",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5056300/2295dc1841071748faf0ae8e8228aa3b8fab4bfb/ss_2295dc1841071748faf0ae8e8228aa3b8fab4bfb.600x338.jpg?t=1792357775"
+      },
+      {
+        "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5056300/9be6497ac439aa19a9d972eac19b41c6ccdd80b9/ss_9be6497ac439aa19a9d972eac19b41c6ccdd80b9.1920x1080.jpg?t=1792357775",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5056300/9be6497ac439aa19a9d972eac19b41c6ccdd80b9/ss_9be6497ac439aa19a9d972eac19b41c6ccdd80b9.600x338.jpg?t=1792357775"
+      },
+      {
+        "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5056300/ffa8475c2e0356ad43681c7d7aa2fc8c95aef38e/ss_ffa8475c2e0356ad43681c7d7aa2fc8c95aef38e.1920x1080.jpg?t=1792357775",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5056300/ffa8475c2e0356ad43681c7d7aa2fc8c95aef38e/ss_ffa8475c2e0356ad43681c7d7aa2fc8c95aef38e.600x338.jpg?t=1792357775"
+      },
+      {
+        "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5056300/6deafce8061e0570c0beb8d8aec7ed751126c395/ss_6deafce8061e0570c0beb8d8aec7ed751126c395.1920x1080.jpg?t=1792357775",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5056300/6deafce8061e0570c0beb8d8aec7ed751126c395/ss_6deafce8061e0570c0beb8d8aec7ed751126c395.600x338.jpg?t=1792357775"
+      }
+    ],
+    "libraryCapsule": {
+      "standard": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5056300/86a288567aa2f9cdd55b44d8152c667279a01c1a/library_capsule.jpg?t=1792357775",
+      "retina": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5056300/86a288567aa2f9cdd55b44d8152c667279a01c1a/library_capsule_2x.jpg?t=1792357775"
+    },
+    "mainCapsule": {
+      "standard": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5056300/56e1e17a2dde3d7cce4f32485b84337774f4836b/capsule_616x353.jpg?t=1792357775",
+      "retina": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5056300/56e1e17a2dde3d7cce4f32485b84337774f4836b/capsule_616x353_2x.jpg?t=1792357775"
+    },
+    "libraryHero": {
+      "standard": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5056300/24f1e086c2887a9daa944ce6d40f610d446a3a79/library_hero.jpg?t=1792357775",
+      "retina": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5056300/24f1e086c2887a9daa944ce6d40f610d446a3a79/library_hero_2x.jpg?t=1792357775"
+    },
+    "tags": [
+      "Auto Battler",
+      "Incremental",
+      "Roguelite",
+      "Strategy",
+      "Bullet Heaven",
+      "Casual"
+    ],
+    "trailer": {
+      "hls": "https://video.akamai.steamstatic.com/store_trailers/5229870/1024346045/a546a728baf5dfa750d1b3b54ba9c9c115fd4613/1792376162/hls_264_master.m3u8?t=1792376917",
+      "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257437563/fcf63ae4885777c13387218490779d71e21159a9/movie_full.jpg?t=1792376917",
+      "demoAppId": 5229870
+    }
+  }
+}

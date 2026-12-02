@@ -1,0 +1,113 @@
+[
+  {
+    "appId": 5056300,
+    "slug": "souls-for-relics",
+    "art": "souls",
+    "libraryLogo": {
+      "standard": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5056300/f5a9b44b6259deb233e0f29dfa12c7f3848c1186/logo.png",
+      "retina": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5056300/f5a9b44b6259deb233e0f29dfa12c7f3848c1186/logo_2x.png",
+      "width": 640,
+      "height": 261
+    },
+    "genre": "Roguelite auto-battler",
+    "pressGenres": ["Roguelite", "Auto Battler", "Incremental", "Strategy"],
+    "build": { "engine": "Godot", "language": "GDScript" },
+    "pitch": "Build a relic loadout, watch it fight, and spend the souls you earn on the next run.",
+    "overview": [
+      "Souls for Relics is an incremental roguelite auto-battler. Choose a character and build around the relics you find while they fight hordes of monsters on their own.",
+      "The souls you collect carry your progress from one run to the next. Each new relic you unlock gives you more combinations to try in future runs."
+    ],
+    "features": [
+      ["Relic rewards", "Earn experience by defeating monsters. Each level-up gives you a choice of randomly drawn relics."],
+      ["Relic synergies", "Improve your character’s stats, add new skills, and combine relics to trigger extra effects."],
+      ["Branching relic tree", "Spend souls between runs to unlock more relics or raise the level of ones you already have."]
+    ],
+    "demo": { "browser": "https://hackoondev.itch.io/souls-for-relics-demo" }
+  },
+  {
+    "appId": 3491670,
+    "slug": "drifters-dont-brake-midnight",
+    "art": "midnight",
+    "libraryLogo": {
+      "standard": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3491670/561c78cdf4eaea7fffd7a35e17bcd01864d8e9ee/logo.png",
+      "retina": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3491670/561c78cdf4eaea7fffd7a35e17bcd01864d8e9ee/logo_2x.png",
+      "width": 640,
+      "height": 360,
+      "bounds": [0, 59, 640, 297]
+    },
+    "cardScreenshot": "02",
+    "genre": "Arcade racing",
+    "pressGenres": ["Arcade racing", "Time Attack", "Drifting"],
+    "youtubeTrailerId": "Rtm--A32X-E",
+    "build": { "engine": "Godot", "language": "GDScript" },
+    "pitch": "A top-down racer where the car never stops accelerating. Use the drift to stay in control.",
+    "overview": [
+      "Drifters Don’t Brake: Midnight is a top-down arcade racer where the car accelerates for the entire stage. With the throttle out of your hands and no brake, steering and drifting are how you stay in control.",
+      "Every stage mixes its own rules with changing terrain. Learn how the car handles on each surface, then replay the course to find a faster line."
+    ],
+    "features": [
+      ["Stage-specific challenges", "A stage might change the lighting, limit how often you can crash, alter your speed, or give you another objective to complete."],
+      ["Varied terrain", "Different surfaces affect your speed, how far the car drifts, or the way the controls respond."],
+      ["Leaderboards and ghost racing", "Compare your stage times on the leaderboards and race against ghosts of your previous runs or runs by other players."],
+      ["Developer target runs", "Every stage has a built-in run by the developer for you to beat."],
+      ["Car customization", "Pick a car model and customize its paint, window color, decals, and decal colors."],
+      ["Adjustable display options", "Choose how ghosts, the minimap, and visual helpers appear while you play."]
+    ],
+    "demo": { "itch": "https://hackoondev.itch.io/drifters-dont-brake-midnight-demo" }
+  },
+  {
+    "appId": 1391610,
+    "slug": "drifters-dont-brake",
+    "art": "drifters",
+    "libraryLogo": {
+      "standard": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1391610/logo.png",
+      "retina": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1391610/logo_2x.png",
+      "width": 640,
+      "height": 360,
+      "bounds": [14, 7, 547, 356]
+    },
+    "cardScreenshot": "03",
+    "genre": "Arcade racing",
+    "pressGenres": ["Arcade racing", "Drifting", "Time trials"],
+    "build": { "engine": "GameMaker", "language": "GML" },
+    "pitch": "Find the fastest line through hand-built courses with an accelerator that’s always on.",
+    "overview": [
+      "Drifters Don’t Brake is a top-down arcade racer where your car accelerates on its own. Drifting is the only way to slow it down, so how you take a corner matters as much as the route you choose.",
+      "Hand-designed stages offer several ways to reach the finish. The shortcuts reward practice, and three modes give you different reasons to revisit a course."
+    ],
+    "features": [
+      ["Regular mode", "Clear every stage and try to beat your own records. The game saves your fastest time for each course."],
+      ["Collectibles mode", "Pick up the three stars scattered through each stage. Finishing earns a rating of one to four stars depending on how many you picked up."],
+      ["Explorer mode", "Look for hidden areas as you collect stars. Their entrances only appear when your car gets close."]
+    ],
+    "demo": { "steamOnStorePage": true, "itch": "https://hackoondev.itch.io/driftersdontbrake" }
+  },
+  {
+    "appId": 654750,
+    "slug": "square-x-square",
+    "art": "square",
+    "libraryLogo": {
+      "standard": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/654750/ba21b4040da70809febf85140bd8c0e5c84c5bbe/logo.png",
+      "retina": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/654750/ba21b4040da70809febf85140bd8c0e5c84c5bbe/logo_2x.png",
+      "width": 640,
+      "height": 360,
+      "bounds": [20, 38, 620, 324]
+    },
+    "genre": "Local multiplayer",
+    "pressGenres": ["Arena brawler", "Local multiplayer"],
+    "build": { "engine": "GameMaker", "language": "GML" },
+    "pitch": "A 2D arena brawler for two to four players, with custom loadouts and random events.",
+    "overview": [
+      "Square x Square is a 2D arena brawler for two to four local players. Choose a hat, a weapon, and a passive ability, then put your loadout to work against your friends.",
+      "Event boxes can change the rules in the middle of a match. A pickup might double everyone’s speed or make the screen go dark at intervals, so players have to adapt mid-fight."
+    ],
+    "features": [
+      ["1,728 possible loadouts", "Choose from 12 hats, 12 weapons, and 12 passive abilities. Hats and weapons affect attack, defense, and speed."],
+      ["Melee and ranged weapons", "Fight up close or use short- and long-range weapons. Some weapons slow opponents or deal critical damage."],
+      ["Wraparound arenas", "Cross an arena’s edge to emerge on the opposite side. Use the wraparound to approach opponents from a different direction."],
+      ["More than 30 random events", "An event box can swap player positions, shuffle everyone’s weapons and hats, or grant unlimited jumps."],
+      ["Four-direction combat", "Double-jump, attack in four directions, and knock opponents back. A downward attack while falling can send you upward."],
+      ["Free-for-all and team play", "Play local free-for-all matches or pair up for two-on-two. The game supports keyboards and controllers."]
+    ]
+  }
+]

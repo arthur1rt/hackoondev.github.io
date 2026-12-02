@@ -1,0 +1,324 @@
+{
+  "5056300": [
+    {
+      "kind": "desktop-icon",
+      "url": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5056300/272e6113aa4d7dda4b1c91522dfb60a523e5c817.ico",
+      "localPath": "assets/icons/games/souls-for-relics.ico",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "kind": "app-icon",
+      "url": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5056300/272e6113aa4d7dda4b1c91522dfb60a523e5c817_full.jpg",
+      "width": 184,
+      "height": 184
+    },
+    {
+      "kind": "library-logo",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5056300/f5a9b44b6259deb233e0f29dfa12c7f3848c1186/logo_2x.png",
+      "width": 1280,
+      "height": 522,
+      "preview": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5056300/f5a9b44b6259deb233e0f29dfa12c7f3848c1186/logo.png"
+    },
+    {
+      "kind": "main-capsule",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5056300/56e1e17a2dde3d7cce4f32485b84337774f4836b/capsule_616x353_2x.jpg",
+      "width": 1232,
+      "height": 706,
+      "preview": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5056300/56e1e17a2dde3d7cce4f32485b84337774f4836b/capsule_616x353.jpg"
+    },
+    {
+      "kind": "header-capsule",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5056300/88346ee19f4efb8f35014cd7ce14a1ed1da6b8e8/header_2x.jpg",
+      "width": 920,
+      "height": 430,
+      "preview": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5056300/88346ee19f4efb8f35014cd7ce14a1ed1da6b8e8/header.jpg"
+    },
+    {
+      "kind": "small-capsule",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5056300/1273408c3f815c81c43470ed92114053745fed6b/capsule_231x87_2x.jpg",
+      "width": 462,
+      "height": 174,
+      "preview": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5056300/1273408c3f815c81c43470ed92114053745fed6b/capsule_231x87.jpg"
+    },
+    {
+      "kind": "vertical-capsule",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5056300/5034ebcdee266485fd920afbc60a323fdae9c6ae/hero_capsule_2x.jpg",
+      "width": 748,
+      "height": 896,
+      "preview": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5056300/5034ebcdee266485fd920afbc60a323fdae9c6ae/hero_capsule.jpg"
+    },
+    {
+      "kind": "library-capsule",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5056300/86a288567aa2f9cdd55b44d8152c667279a01c1a/library_capsule_2x.jpg",
+      "width": 600,
+      "height": 900,
+      "preview": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5056300/86a288567aa2f9cdd55b44d8152c667279a01c1a/library_capsule.jpg"
+    },
+    {
+      "kind": "library-header",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5056300/2bc4b72bd84e61d21e8b3d23989eae41fe8d9bd0/library_header_2x.jpg",
+      "width": 920,
+      "height": 430,
+      "preview": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5056300/2bc4b72bd84e61d21e8b3d23989eae41fe8d9bd0/library_header.jpg"
+    },
+    {
+      "kind": "library-hero",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5056300/24f1e086c2887a9daa944ce6d40f610d446a3a79/library_hero_2x.jpg",
+      "width": 3840,
+      "height": 1240,
+      "preview": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5056300/24f1e086c2887a9daa944ce6d40f610d446a3a79/library_hero.jpg"
+    },
+    {
+      "kind": "library-hero-blurred",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5056300/24f1e086c2887a9daa944ce6d40f610d446a3a79/library_hero_blur.jpg",
+      "width": 192,
+      "height": 62
+    },
+    {
+      "kind": "store-background",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5056300/d4c0f1cc9c28464eb5643d9fe142223751f8322e/page_bg_raw.jpg",
+      "width": 1438,
+      "height": 810
+    },
+    {
+      "kind": "store-background-faded",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5056300/d4c0f1cc9c28464eb5643d9fe142223751f8322e/page_bg_v6.jpg",
+      "width": 1438,
+      "height": 810
+    }
+  ],
+  "3491670": [
+    {
+      "kind": "desktop-icon",
+      "url": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3491670/b04971df120d3d21b70f0a040137808a1a1ed7be.ico",
+      "localPath": "assets/icons/games/drifters-dont-brake-midnight.ico",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "kind": "app-icon",
+      "url": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3491670/b04971df120d3d21b70f0a040137808a1a1ed7be_full.jpg",
+      "width": 184,
+      "height": 184
+    },
+    {
+      "kind": "library-logo",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3491670/561c78cdf4eaea7fffd7a35e17bcd01864d8e9ee/logo_2x.png",
+      "width": 1280,
+      "height": 720,
+      "preview": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3491670/561c78cdf4eaea7fffd7a35e17bcd01864d8e9ee/logo.png"
+    },
+    {
+      "kind": "main-capsule",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3491670/c943994961213b341b74fdce3fd836c0443c7fdb/capsule_616x353_2x.jpg",
+      "width": 1232,
+      "height": 706,
+      "preview": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3491670/c943994961213b341b74fdce3fd836c0443c7fdb/capsule_616x353.jpg"
+    },
+    {
+      "kind": "shared-header",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3491670/0c34d1f5aa02300493a6cef907908306caf25fb1/header_2x.jpg",
+      "width": 920,
+      "height": 430,
+      "preview": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3491670/0c34d1f5aa02300493a6cef907908306caf25fb1/header.jpg"
+    },
+    {
+      "kind": "small-capsule",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3491670/b54580ca2f062c3e1f2dfd67509f36462357d25e/capsule_231x87_2x.jpg",
+      "width": 462,
+      "height": 174,
+      "preview": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3491670/b54580ca2f062c3e1f2dfd67509f36462357d25e/capsule_231x87.jpg"
+    },
+    {
+      "kind": "vertical-capsule",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3491670/2cff0988d5a3111faa816d0e63f08cfb3d51814f/hero_capsule_2x.jpg",
+      "width": 748,
+      "height": 896,
+      "preview": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3491670/2cff0988d5a3111faa816d0e63f08cfb3d51814f/hero_capsule.jpg"
+    },
+    {
+      "kind": "library-capsule",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3491670/881096910a8f089a124aa017e55d93b61d2ec9a6/library_600x900_2x.jpg",
+      "width": 600,
+      "height": 900,
+      "preview": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3491670/881096910a8f089a124aa017e55d93b61d2ec9a6/library_600x900.jpg"
+    },
+    {
+      "kind": "library-hero",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3491670/e4fb3fac1fe650033a558a68c4c1e06c5417d4c5/library_hero_2x.jpg",
+      "width": 3840,
+      "height": 1240,
+      "preview": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3491670/e4fb3fac1fe650033a558a68c4c1e06c5417d4c5/library_hero.jpg"
+    },
+    {
+      "kind": "library-hero-blurred",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3491670/e4fb3fac1fe650033a558a68c4c1e06c5417d4c5/library_hero_blur.jpg",
+      "width": 192,
+      "height": 62
+    },
+    {
+      "kind": "store-background",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3491670/70d06c0a7a0754138821de3aa287c60fc301812f/page_bg_raw.jpg",
+      "width": 1438,
+      "height": 810
+    },
+    {
+      "kind": "store-background-faded",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3491670/70d06c0a7a0754138821de3aa287c60fc301812f/page_bg_v6.jpg",
+      "width": 1438,
+      "height": 810
+    }
+  ],
+  "1391610": [
+    {
+      "kind": "desktop-icon",
+      "url": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1391610/4bee9031971febd2d1ec8a15fa1841a10baabfb1.ico",
+      "localPath": "assets/icons/games/drifters-dont-brake.ico",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "kind": "app-icon",
+      "url": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1391610/c6e881754ee28974a5f4c56ec6f70b7192ae6fc3.jpg",
+      "width": 32,
+      "height": 32
+    },
+    {
+      "kind": "library-logo",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1391610/logo_2x.png",
+      "width": 1280,
+      "height": 720,
+      "preview": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1391610/logo.png"
+    },
+    {
+      "kind": "main-capsule",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1391610/capsule_616x353.jpg",
+      "width": 616,
+      "height": 353
+    },
+    {
+      "kind": "header-capsule",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1391610/header.jpg",
+      "width": 460,
+      "height": 215
+    },
+    {
+      "kind": "small-capsule",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1391610/capsule_231x87.jpg",
+      "width": 231,
+      "height": 87
+    },
+    {
+      "kind": "vertical-capsule",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1391610/hero_capsule.jpg",
+      "width": 374,
+      "height": 448
+    },
+    {
+      "kind": "library-capsule",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1391610/library_600x900_2x.jpg",
+      "width": 600,
+      "height": 900,
+      "preview": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1391610/library_600x900.jpg"
+    },
+    {
+      "kind": "library-hero",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1391610/0667695b7526467a0fac80e5426ff4de058bd143/library_hero_2x.jpg",
+      "width": 3840,
+      "height": 1240,
+      "preview": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1391610/0667695b7526467a0fac80e5426ff4de058bd143/library_hero.jpg"
+    },
+    {
+      "kind": "library-hero-blurred",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1391610/0667695b7526467a0fac80e5426ff4de058bd143/library_hero_blur.jpg",
+      "width": 192,
+      "height": 62
+    },
+    {
+      "kind": "community-header",
+      "url": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1391610/006b805315c6f675e20a614834f3152bbdfc73ce.jpg",
+      "width": 184,
+      "height": 69
+    }
+  ],
+  "654750": [
+    {
+      "kind": "desktop-icon",
+      "url": "https://shared.akamai.steamstatic.com/community_assets/images/apps/654750/d35d063907d2704fe8f03a89b8b968ad04d07b6f.ico",
+      "localPath": "assets/icons/games/square-x-square.ico",
+      "width": 32,
+      "height": 32
+    },
+    {
+      "kind": "app-icon",
+      "url": "https://shared.akamai.steamstatic.com/community_assets/images/apps/654750/7ad2c569f4cdcfca803b608f5aad626c4ea54ac3.jpg",
+      "width": 32,
+      "height": 32
+    },
+    {
+      "kind": "library-logo",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/654750/ba21b4040da70809febf85140bd8c0e5c84c5bbe/logo_2x.png",
+      "width": 1280,
+      "height": 720,
+      "preview": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/654750/ba21b4040da70809febf85140bd8c0e5c84c5bbe/logo.png"
+    },
+    {
+      "kind": "main-capsule",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/654750/d78bec1f3bd15e92a32cb807404e6407d2e3481c/capsule_616x353.jpg",
+      "width": 616,
+      "height": 353
+    },
+    {
+      "kind": "header-capsule",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/654750/header.jpg",
+      "width": 460,
+      "height": 215
+    },
+    {
+      "kind": "small-capsule",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/654750/810e90d9fb6e5d74e334cbb7e14a7a19c4bfb457/capsule_231x87.jpg",
+      "width": 231,
+      "height": 87
+    },
+    {
+      "kind": "vertical-capsule",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/654750/3948b01058c63859e92ac4c9c70c965922799406/hero_capsule.jpg",
+      "width": 374,
+      "height": 448
+    },
+    {
+      "kind": "library-capsule",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/654750/1318f4beec407ccec102e7ab7ea512bc5244c1ca/library_600x900_2x.jpg",
+      "width": 600,
+      "height": 900,
+      "preview": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/654750/1318f4beec407ccec102e7ab7ea512bc5244c1ca/library_600x900.jpg"
+    },
+    {
+      "kind": "library-header",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/654750/33ac7daaa378d7fd99082904c4274480060ed4d0/library_header_2x.jpg",
+      "width": 920,
+      "height": 430,
+      "preview": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/654750/33ac7daaa378d7fd99082904c4274480060ed4d0/library_header.jpg"
+    },
+    {
+      "kind": "library-hero",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/654750/8409c2bb93b10a9869426889c8ec42f7fb2f4f12/library_hero_2x.jpg",
+      "width": 3840,
+      "height": 1240,
+      "preview": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/654750/8409c2bb93b10a9869426889c8ec42f7fb2f4f12/library_hero.jpg"
+    },
+    {
+      "kind": "library-hero-blurred",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/654750/8409c2bb93b10a9869426889c8ec42f7fb2f4f12/library_hero_blur.jpg",
+      "width": 192,
+      "height": 62
+    },
+    {
+      "kind": "community-header",
+      "url": "https://shared.akamai.steamstatic.com/community_assets/images/apps/654750/545b58d809823aeb706e117885632673282cff4d.jpg",
+      "width": 184,
+      "height": 69
+    }
+  ]
+}

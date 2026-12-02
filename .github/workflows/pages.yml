@@ -1,0 +1,59 @@
+name: Publish GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '23 11 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: read
+    steps:
+      - name: Check out the site
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Set up Node
+        uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+          package-manager-cache: false
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+      - name: Refresh Steam data and build
+        run: node scripts/build.mjs --refresh-steam
+      - name: Prepare the site
+        run: |
+          mkdir -p "$RUNNER_TEMP/portfolio-site"
+          cp -R index.html assets projects "$RUNNER_TEMP/portfolio-site/"
+      - name: Upload the site
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: ${{ runner.temp }}/portfolio-site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
