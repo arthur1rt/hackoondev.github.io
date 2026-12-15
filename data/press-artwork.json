@@ -1,4 +1,86 @@
 {
+  "5799920": [
+    {
+      "kind": "desktop-icon",
+      "url": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5799920/19df6f83e85dbf661c9b8b5189f3a8c7283b5331.ico",
+      "localPath": "assets/icons/games/drift-lift-race.ico",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "kind": "app-icon",
+      "url": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5799920/177d6f86708c694965a72ca94f7e38ce3609193d_full.jpg",
+      "width": 184,
+      "height": 184
+    },
+    {
+      "kind": "library-logo",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5799920/b27d829011dd8341020867175726602316e71a3c/logo_2x.png",
+      "width": 1280,
+      "height": 720,
+      "preview": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5799920/b27d829011dd8341020867175726602316e71a3c/logo.png"
+    },
+    {
+      "kind": "main-capsule",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5799920/5cbfdc9377f449050ee9b079ec7dfece108005f1/capsule_616x353_2x.jpg",
+      "width": 1232,
+      "height": 706,
+      "preview": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5799920/5cbfdc9377f449050ee9b079ec7dfece108005f1/capsule_616x353.jpg"
+    },
+    {
+      "kind": "shared-header",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5799920/23a16c3db75def2be1ae90855609521bd5bbe06a/header_2x.jpg",
+      "width": 920,
+      "height": 430,
+      "preview": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5799920/23a16c3db75def2be1ae90855609521bd5bbe06a/header.jpg"
+    },
+    {
+      "kind": "small-capsule",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5799920/92326176401152b6c7bdd65ab17c2f94bd04f4c5/capsule_231x87_2x.jpg",
+      "width": 462,
+      "height": 174,
+      "preview": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5799920/92326176401152b6c7bdd65ab17c2f94bd04f4c5/capsule_231x87.jpg"
+    },
+    {
+      "kind": "vertical-capsule",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5799920/08c5813947c5f76ae64c318bec70f604c53eca56/hero_capsule_2x.jpg",
+      "width": 748,
+      "height": 896,
+      "preview": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5799920/08c5813947c5f76ae64c318bec70f604c53eca56/hero_capsule.jpg"
+    },
+    {
+      "kind": "library-capsule",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5799920/ff9bdda8c51bb066536e85b03aca14e62c9e29b9/library_capsule_2x.jpg",
+      "width": 600,
+      "height": 900,
+      "preview": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5799920/ff9bdda8c51bb066536e85b03aca14e62c9e29b9/library_capsule.jpg"
+    },
+    {
+      "kind": "library-hero",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5799920/6901da87220a56fe5b01a1eb66a8dd8f75a1d5bd/library_hero_2x.jpg",
+      "width": 3840,
+      "height": 1240,
+      "preview": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5799920/6901da87220a56fe5b01a1eb66a8dd8f75a1d5bd/library_hero.jpg"
+    },
+    {
+      "kind": "library-hero-blurred",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5799920/6901da87220a56fe5b01a1eb66a8dd8f75a1d5bd/library_hero_blur.jpg",
+      "width": 192,
+      "height": 62
+    },
+    {
+      "kind": "store-background",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5799920/5924b4cbe2f5f029a0f9203ccea84f122e99edce/page_bg_raw.jpg",
+      "width": 1438,
+      "height": 810
+    },
+    {
+      "kind": "store-background-faded",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5799920/5924b4cbe2f5f029a0f9203ccea84f122e99edce/page_bg_v6.jpg",
+      "width": 1438,
+      "height": 810
+    }
+  ],
   "5056300": [
     {
       "kind": "desktop-icon",

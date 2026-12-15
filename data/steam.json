@@ -277,5 +277,80 @@
       "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257437563/fcf63ae4885777c13387218490779d71e21159a9/movie_full.jpg?t=1792376917",
       "demoAppId": 5229870
     }
+  },
+  "5799920": {
+    "title": "Drift, Lift, Race!",
+    "shortDescription": "Drift for boost and fire your thrusters to jump between rooftops. Race ghosts, climb the online leaderboards, and build your own tracks in this arcade time-attack racer.",
+    "shortDescriptionPt": "Faça drift pra ganhar turbo e use os propulsores pra pular de um telhado pro outro. Corra contra fantasmas, suba no ranking online e crie suas próprias pistas neste jogo de corrida arcade.",
+    "developer": "HackoonDev",
+    "releaseDate": "Q1 2027",
+    "released": false,
+    "freeToPlay": false,
+    "platforms": [
+      "Windows"
+    ],
+    "genres": [
+      "Racing"
+    ],
+    "demoAppId": null,
+    "trailer": null,
+    "screenshots": [
+      {
+        "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5799920/2a2c20430a6e6d293295770c7d76f2a52f4c5ef4/ss_2a2c20430a6e6d293295770c7d76f2a52f4c5ef4.1920x1080.jpg?t=1797293470",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5799920/2a2c20430a6e6d293295770c7d76f2a52f4c5ef4/ss_2a2c20430a6e6d293295770c7d76f2a52f4c5ef4.600x338.jpg?t=1797293470"
+      },
+      {
+        "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5799920/819af08ffaf870463c933bdb3fc5ab1f57bc08e7/ss_819af08ffaf870463c933bdb3fc5ab1f57bc08e7.1920x1080.jpg?t=1797293470",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5799920/819af08ffaf870463c933bdb3fc5ab1f57bc08e7/ss_819af08ffaf870463c933bdb3fc5ab1f57bc08e7.600x338.jpg?t=1797293470"
+      },
+      {
+        "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5799920/03ed44b048a846ad3f63a9bdffb510aa4c10a3ed/ss_03ed44b048a846ad3f63a9bdffb510aa4c10a3ed.1920x1080.jpg?t=1797293470",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5799920/03ed44b048a846ad3f63a9bdffb510aa4c10a3ed/ss_03ed44b048a846ad3f63a9bdffb510aa4c10a3ed.600x338.jpg?t=1797293470"
+      },
+      {
+        "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5799920/0ba606ff26393436d1aa604c5280b9aa6c4d0c7a/ss_0ba606ff26393436d1aa604c5280b9aa6c4d0c7a.1920x1080.jpg?t=1797293470",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5799920/0ba606ff26393436d1aa604c5280b9aa6c4d0c7a/ss_0ba606ff26393436d1aa604c5280b9aa6c4d0c7a.600x338.jpg?t=1797293470"
+      },
+      {
+        "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5799920/3fa8176f6f184efefdfbffb944aece2af3d07811/ss_3fa8176f6f184efefdfbffb944aece2af3d07811.1920x1080.jpg?t=1797293470",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5799920/3fa8176f6f184efefdfbffb944aece2af3d07811/ss_3fa8176f6f184efefdfbffb944aece2af3d07811.600x338.jpg?t=1797293470"
+      },
+      {
+        "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5799920/8e920983b208efc3f5131454e54df459859a76f0/ss_8e920983b208efc3f5131454e54df459859a76f0.1920x1080.jpg?t=1797293470",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5799920/8e920983b208efc3f5131454e54df459859a76f0/ss_8e920983b208efc3f5131454e54df459859a76f0.600x338.jpg?t=1797293470"
+      },
+      {
+        "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5799920/46054d57e1e7dcae8cc92e17067f0a84749208c1/ss_46054d57e1e7dcae8cc92e17067f0a84749208c1.1920x1080.jpg?t=1797293470",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5799920/46054d57e1e7dcae8cc92e17067f0a84749208c1/ss_46054d57e1e7dcae8cc92e17067f0a84749208c1.600x338.jpg?t=1797293470"
+      },
+      {
+        "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5799920/71e335a81859f22d84c2292d3e0c08b5a860f064/ss_71e335a81859f22d84c2292d3e0c08b5a860f064.1920x1080.jpg?t=1797293470",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5799920/71e335a81859f22d84c2292d3e0c08b5a860f064/ss_71e335a81859f22d84c2292d3e0c08b5a860f064.600x338.jpg?t=1797293470"
+      },
+      {
+        "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5799920/1ee7de58f0c4c95282a7247342f87cf56bdf008f/ss_1ee7de58f0c4c95282a7247342f87cf56bdf008f.1920x1080.jpg?t=1797293470",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5799920/1ee7de58f0c4c95282a7247342f87cf56bdf008f/ss_1ee7de58f0c4c95282a7247342f87cf56bdf008f.600x338.jpg?t=1797293470"
+      }
+    ],
+    "libraryCapsule": {
+      "standard": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5799920/ff9bdda8c51bb066536e85b03aca14e62c9e29b9/library_capsule.jpg?t=1797293470",
+      "retina": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5799920/ff9bdda8c51bb066536e85b03aca14e62c9e29b9/library_capsule_2x.jpg?t=1797293470"
+    },
+    "mainCapsule": {
+      "standard": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5799920/5cbfdc9377f449050ee9b079ec7dfece108005f1/capsule_616x353.jpg?t=1797293470",
+      "retina": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5799920/5cbfdc9377f449050ee9b079ec7dfece108005f1/capsule_616x353_2x.jpg?t=1797293470"
+    },
+    "libraryHero": {
+      "standard": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5799920/6901da87220a56fe5b01a1eb66a8dd8f75a1d5bd/library_hero.jpg?t=1797293470",
+      "retina": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5799920/6901da87220a56fe5b01a1eb66a8dd8f75a1d5bd/library_hero_2x.jpg?t=1797293470"
+    },
+    "tags": [
+      "Racing",
+      "Driving",
+      "Arcade",
+      "3D",
+      "Controller",
+      "1990's"
+    ]
   }
 }

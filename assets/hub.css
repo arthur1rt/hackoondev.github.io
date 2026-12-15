@@ -115,6 +115,7 @@
 }
 .row-square { --stripe: #de858e; }
 .row-souls { --stripe: #82a8d6; }
+.row-drift-lift-race { --stripe: #f1af75; }
 .row-art {
   align-self: center;
   aspect-ratio: 2 / 3;

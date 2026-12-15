@@ -1,6 +1,18 @@
 .project {
   --radius: .6rem;
 }
+.theme-drift-lift-race {
+  --paper: #21191d;
+  --panel: #30232a;
+  --ink: #fff4e7;
+  --muted: #e9d4c6;
+  --line: #765b59;
+  --accent: #ffd06d;
+  --on-accent: #352114;
+  --focus: #a0efd8;
+  --banner: radial-gradient(ellipse at 73% 25%, #6a4247, #261d25 65%);
+  --frame: #be8d79;
+}
 .theme-midnight {
   --paper: #121224;
   --panel: #1e1933;
@@ -165,6 +177,7 @@
 }
 .screenshot picture { display: block; }
 .hero-art img { width: auto; height: auto; }
+.theme-drift-lift-race .hero-art { box-shadow: .45rem .45rem 0 #67434a; }
 .theme-midnight .hero-art { box-shadow: .65rem .65rem 0 #3a2f68; }
 .theme-drifters .hero-art { box-shadow: .46rem .46rem 0 #8b5487; }
 .theme-square .hero-art { border-width: 2px; box-shadow: .47rem .47rem 0 #b5566f; }

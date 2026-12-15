@@ -24,6 +24,7 @@
     "Released": "Lançado",
     "Announced": "Anunciado",
     "Planned release": "Lançamento previsto",
+    "Q1 2027": "1º trimestre de 2027",
     "Coming soon": "Em breve",
     "To be announced": "A anunciar",
     "Engine": "Motor de jogo",
@@ -95,6 +96,7 @@
     "Driving": "Direção",
     "Difficult": "Difícil",
     "Retro": "Retrô",
+    "1990's": "Anos 1990",
     "Fast-Paced": "Ritmo acelerado",
     "Top-Down": "Visão de cima",
     "Time Attack": "Corrida contra o tempo",
@@ -119,6 +121,20 @@
     "Combat": "Combate"
   },
   "projects": {
+    "drift-lift-race": {
+      "pitch": "Carregue o turbo fazendo drift e use os propulsores para levar a corrida para o ar.",
+      "overview": [
+        "Drift, Lift, Race! é um jogo de corrida arcade contra o relógio para um jogador. Encontre o caminho mais rápido pelos telhados da cidade, pelas pistas de esqui e pelas garagens subterrâneas. Depois, volte para bater seu recorde ou testar outra rota.",
+        "Salte sobre vãos e siga pelas pistas magnéticas, que passam por paredes e tetos. Procure atalhos para ganhar tempo ou saia do trajeto para pegar rodas colecionáveis."
+      ],
+      "features": {
+        "Drift boost and air tricks": ["Turbo de drift e manobras aéreas", "Aqueça os pneus fazendo drift e solte o botão para ativar o turbo. Use os propulsores para ir mais longe nos saltos e ganhe pontos de estilo com giros e mortais."],
+        "World Tour": ["Turnê Mundial", "Passe pelos checkpoints antes que o tempo acabe nas corridas de ponto a ponto e nos circuitos com várias voltas. Complete as fases para desbloquear novas pistas."],
+        "Ghost racing and leaderboards": ["Corridas contra fantasmas e rankings", "Tente superar sua melhor corrida ou ganhe medalhas batendo os fantasmas da pista. Compare seus tempos nos rankings online e corra contra os fantasmas de outros jogadores."],
+        "Car customization": ["Personalização do carro", "Ganhe conquistas para desbloquear modelos de carro, rodas, adesivos e neon. Na Garagem, pinte a carroceria, os para-choques e os vidros e sobreponha adesivos."],
+        "Map Maker": ["Editor de Pistas", "Crie pistas com curvas inclinadas, rampas e loops magnéticos. Adicione checkpoints, faixas de turbo e elementos de cenário. Depois, teste e compartilhe sua pista."]
+      }
+    },
     "souls-for-relics": {
       "shortDescription": "Um roguelite incremental de combate automático em que você escolhe relíquias aleatórias, cria sinergias poderosas, ganha almas e desbloqueia novas possibilidades entre as partidas.",
       "pitch": "Monte uma combinação de relíquias, veja seu personagem lutar e use as almas que ganhar na próxima partida.",

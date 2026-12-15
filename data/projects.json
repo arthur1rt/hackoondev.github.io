@@ -1,5 +1,32 @@
 [
   {
+    "appId": 5799920,
+    "slug": "drift-lift-race",
+    "art": "drift-lift-race",
+    "libraryLogo": {
+      "standard": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5799920/b27d829011dd8341020867175726602316e71a3c/logo.png",
+      "retina": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5799920/b27d829011dd8341020867175726602316e71a3c/logo_2x.png",
+      "width": 640,
+      "height": 360,
+      "bounds": [10, 129, 630, 357]
+    },
+    "genre": "Arcade racing",
+    "pressGenres": ["Arcade racing", "Time Attack", "Drifting"],
+    "build": { "engine": "Godot", "language": "GDScript" },
+    "pitch": "Build up boost in a drift, then use your thrusters to take the race off the ground.",
+    "overview": [
+      "Drift, Lift, Race! is a single-player arcade time-attack racer. Find the fastest line across city rooftops, down ski slopes, and through underground garages, then come back to beat your best time or try a new route.",
+      "Jump gaps and follow magnetic roads up walls and across ceilings. Look for shortcuts to save time, or venture off the racing line to pick up collectible wheels."
+    ],
+    "features": [
+      ["Drift boost and air tricks", "Heat up your tires in a drift, then release it for a speed burst. Fire your thrusters to extend a jump and score style points with flips and spins."],
+      ["World Tour", "Beat checkpoint timers in point-to-point stages and multi-lap races. Finish stages to unlock new courses."],
+      ["Ghost racing and leaderboards", "Chase your own best run or earn medals by beating stage ghosts. Compare times on the online leaderboards and race recordings from other players."],
+      ["Car customization", "Earn achievements to unlock car models, rims, decals, and underglow. Paint the body, bumpers, and windows, and layer decals in the Garage."],
+      ["Map Maker", "Build tracks with banked turns, jumps, and magnetic loops. Add checkpoints, boost pads, and scenery, then test-drive and share your course."]
+    ]
+  },
+  {
     "appId": 5056300,
     "slug": "souls-for-relics",
     "art": "souls",
